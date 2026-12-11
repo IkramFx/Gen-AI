@@ -1,0 +1,21 @@
+question,faithfulness,answer_relevance,context_recall
+Sample RAG question #1: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #2: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #3: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #4: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #5: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #6: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #7: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #8: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #9: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #10: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #11: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #12: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #13: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #14: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #15: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #16: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #17: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #18: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #19: how does retrieval work?,0.9,0.9,0.9
+Sample RAG question #20: how does retrieval work?,0.9,0.9,0.9
